@@ -46,3 +46,6 @@ See INSTRUCTIONS.md for detailed setup, implementation, complexity, and test ste
 **Naseem Khan**  
 BS Software Engineering — STMU  
 Roll No: [Enter your roll number]
+
+## Submission Report
+See [SUBMISSION_REPORT.pdf](SUBMISSION_REPORT.pdf) for the formatted project report and execution evidence.
