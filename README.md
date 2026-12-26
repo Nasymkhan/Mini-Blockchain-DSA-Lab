@@ -3,8 +3,8 @@
 **Course:** Data Structures and Algorithms (Lab)  
 **Department:** Faculty of Computing, Shifa Tameer-e-Millat University  
 **Instructor:** Mr. Hammad Abbasi  
-**Student:** Naseem Khan  
-**Roll No:** [Enter your roll number]
+**Student:** Naseem Khan and Musa 
+**Roll No:** BSSE-25s-0102 - BSSE-25s-0101
 
 ## Project Overview
 A console-based Java mini blockchain demonstrating how blocks are linked using cryptographic hashes. Each block stores data, a timestamp, its SHA-256 hash, and the previous block's hash.
